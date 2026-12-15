@@ -12,4 +12,5 @@ String formatCurrency (double value){
       buffer.write('.');
     }
   }
+  return '$sign${buffer.toString()},$decimalPart';
 }
