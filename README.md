@@ -53,8 +53,8 @@ test/
 Requisito: [Dart SDK](https://dart.dev/get-dart) 3.0 ou superior.
 
 ```bash
-git clone [link do repositório]
-cd [nome-do-repositório]
+git clone https://github.com/DenisAllvz/gerenciador_financeiro.git
+cd gerenciador_financeiro
 dart pub get
 dart run
 ```
@@ -80,4 +80,4 @@ A implementação, as decisões sobre a estrutura do projeto e os ajustes necess
 
 ## Vídeo de apresentação
 
-[link do vídeo]
+[\[link do vídeo\]](https://drive.google.com/drive/folders/1O5b0Fr_sxRr0nDfRLJowaBy6uYSTQdMk?usp=sharing)
